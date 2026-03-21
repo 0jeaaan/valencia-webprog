@@ -33,7 +33,7 @@ function App() {
             
             <div className="info-item">
               <label>Bio:</label>
-              <p>Add a brief bio or professional summary about yourself</p>
+              <p>I am a passionate web developer with experience in building dynamic and responsive web applications using React, JavaScript, and CSS.</p>
             </div>
             
             <div className="info-item">
